@@ -1,5 +1,3 @@
-# 涂鸦智能 Android IPC SDK 文档
-
 <!---SDK下载;--->
 
 <!---* [minSdkVersion >= Anroid N](assets/24/ipc-sdk.zip)--->
